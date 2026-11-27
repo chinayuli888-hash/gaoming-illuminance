@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">高明照度计算器</string>
+    <string name="app_name_with_version">%1$s 1.0</string>
+</resources>
